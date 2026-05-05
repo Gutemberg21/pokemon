@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>pokemon</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="orgcaixa">   
+        <div class="caixa"> 
+            <h2>Busca de Pokémon</h2>
+            
+            <div class="caixa-nome">
+                <input type="text" id="campoBusca" placeholder="Digite o nome do Pokémon...">
+            </div> 
+
+            <button id="btnPesquisa">Pesquisar</button>
+            
+            <div id="msgErro" class="escondido">
+                Pokémon não encontrado, tente de novo.
+            </div>
+
+            <div id="resultado" class="escondido">
+                <img id="pokeImg" src="" alt="imagem do pokemon">
+                <h3 id="pokeNome"></h3>
+                <p><strong>ID:</strong> <span id="pokeID"></span></p>
+                <p><strong>Altura:</strong> <span id="pokeAltura"></span></p>
+                <p><strong>Peso:</strong> <span id="pokePeso"></span></p>
+                <p><strong>Tipo:</strong> <span id="pokeTipo"></span></p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
